@@ -1,13 +1,14 @@
 <div class="layout">
-  <div class="himym-col">
+  <div class="flex flex--col flex--center-x text--center gap--medium w--full">
     {% if q.image != blank %}
-      <img class="himym-img" src="{{ q.image }}" alt="{{ q.character }}" style="width: 110px; height: 130px;" />
+      <img class="himym-img image-dither" src="{{ q.image }}" alt="{{ q.character }}" style="width: 110px; height: 130px;" />
     {% endif %}
-    <span class="title title--small" data-clamp="5">“{{ q.quote }}”</span>
-    <span class="label label--small">— {{ q.character }}</span>
+    <span class="title title--small lg:title--xlarge" data-clamp="5" data-clamp-lg="8">“{{ q.quote }}”</span>
+    <span class="label label--small lg:label--large">— {{ q.character }}</span>
   </div>
 </div>
 
 <div class="title_bar">
   <span class="title">HIMYM</span>
+  <span class="instance">MacLaren's Pub</span>
 </div>
