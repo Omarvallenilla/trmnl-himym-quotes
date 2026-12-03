@@ -6,10 +6,10 @@ A custom [TRMNL](https://usetrmnl.com/) Private Plugin inspired by *The Office* 
 
 ## ✨ Features
 
-- **Zero Backend Required:** Uses TRMNL's **Polling** strategy against a static JSON file (`data/himym_quotes.json`) with Liquid timestamp-based selection and a built-in fallback.
-- **E-Ink Optimized Portraits:** Applies `grayscale(100%) contrast(125%)` styling so character portraits dither cleanly on 1-bit/2-bit e-ink displays.
+- **Zero Backend Required:** Uses TRMNL's **Polling** strategy against a static JSON file (`data/himym_quotes.json`) with a prime-mixed Liquid timestamp hash (avoiding even-modulo cycling on fixed refresh intervals) and a built-in fallback.
+- **E-Ink Optimized Portraits:** Uses TRMNL's `image-dither` class and `grayscale(100%) contrast(125%)` styling, with responsive sizing for both **TRMNL OG** (800×480) and **TRMNL X**.
 - **All 4 TRMNL Layouts Supported:**
-  - `full.liquid` — Hero layout with 240×300 portrait, quote, character name, and episode metadata.
+  - `full.liquid` — Hero layout with responsive portrait, quote (`data-clamp="5"`), character name, and episode metadata.
   - `half_horizontal.liquid` — Compact horizontal split with 90×110 thumbnail and `data-clamp="3"`.
   - `half_vertical.liquid` — Centered vertical stack with 110×130 portrait and `data-clamp="5"`.
   - `quadrant.liquid` — Compact card with 38×38 avatar and `data-clamp="4"`.
@@ -28,13 +28,14 @@ trmnl-himym-quotes/
 ├── images/
 │   └── .gitkeep                  # Place character portraits here (barney.png, ted.png, etc.)
 ├── src/
-│   ├── shared.liquid             # Shared Liquid selection logic and CSS
+│   ├── shared.liquid             # Prime-mixed Liquid selection logic and responsive CSS
 │   ├── full.liquid               # Full screen layout
 │   ├── half_horizontal.liquid    # Half Horizontal layout
 │   ├── half_vertical.liquid      # Half Vertical layout
 │   └── quadrant.liquid           # Quadrant layout
 ├── LICENSE
-└── README.md
+├── README.md
+└── settings.yml                  # TRMNL Private Plugin / Recipe manifest
 ```
 
 ---

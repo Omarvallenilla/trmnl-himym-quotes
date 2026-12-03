@@ -1,7 +1,7 @@
 <div class="layout">
   <div class="himym-col">
     {% if q.image != blank %}
-      <img class="himym-img" src="{{ q.image }}" alt="{{ q.character }}" style="width: 110px; height: 130px;" />
+      <img class="himym-img image-dither" src="{{ q.image }}" alt="{{ q.character }}" style="width: 110px; height: 130px;" />
     {% endif %}
     <span class="title title--small" data-clamp="5">“{{ q.quote }}”</span>
     <span class="label label--small">— {{ q.character }}</span>

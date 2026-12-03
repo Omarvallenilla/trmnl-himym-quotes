@@ -1,6 +1,13 @@
-{% assign timestamp = "now" | date: "%s" | plus: 0 %}
+{% assign ts = "now" | date: "%s" | plus: 0 %}
+{% assign day = "now" | date: "%j" | plus: 0 %}
+{% assign hour = "now" | date: "%H" | plus: 0 %}
+{% assign h1 = ts | modulo: 997 | times: 31 %}
+{% assign h2 = day | times: 17 %}
+{% assign h3 = hour | times: 13 %}
+{% assign seed = h1 | plus: h2 | plus: h3 %}
+
 {% if quotes.size > 0 %}
-  {% assign index = timestamp | modulo: quotes.size %}
+  {% assign index = seed | modulo: quotes.size %}
   {% assign q = quotes[index] %}
 {% else %}
   {% assign q = '{"character":"Barney Stinson","quote":"Turning a bad mood around instantly by choosing to be awesome instead.","episode":"Season 2 · Early Callback","image":""}' | parse_json %}
@@ -35,6 +42,16 @@
     border: 2px solid #000;
     filter: grayscale(100%) contrast(125%);
     flex-shrink: 0;
+  }
+  .himym-img--full {
+    width: 180px;
+    height: 230px;
+  }
+  @media (min-width: 1000px) {
+    .himym-img--full {
+      width: 260px;
+      height: 340px;
+    }
   }
   .himym-meta {
     flex: 1;
