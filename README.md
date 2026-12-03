@@ -13,7 +13,7 @@ A custom [TRMNL](https://usetrmnl.com/) Private Plugin inspired by *The Office* 
   - `half_horizontal.liquid` — Compact horizontal split with 90×110 thumbnail and `data-clamp="3"`.
   - `half_vertical.liquid` — Centered vertical stack with 110×130 portrait and `data-clamp="5"`.
   - `quadrant.liquid` — Compact card with 38×38 avatar and `data-clamp="4"`.
-- **95 Curated Entries:** Spanning Barney Stinson, Ted Mosby, Marshall Eriksen, Lily Aldrin, Robin Scherbatsky, and Tracy McConnell.
+- **60 Curated Quotes:** Real show quotes spanning Barney Stinson, Ted Mosby, Marshall Eriksen, Lily Aldrin, Robin Scherbatsky, and Tracy McConnell.
 
 ---
 
