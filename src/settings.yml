@@ -13,14 +13,14 @@ polling_body: ''
 id: 552672
 oauth_enabled: 'false'
 oauth_pkce_enabled: 'no'
+custom_fields:
+- keyname: about
+  field_type: author_bio
+  name: About This Plugin
+  category: entertainment,humor
+  description: Displays curated quotes and character portraits from How I Met Your Mother across Full, Half Horizontal, Half Vertical, and Quadrant e-ink layouts.
+  github_url: https://github.com/Omarvallenilla/trmnl-himym-quotes
+  learn_more_url: https://github.com/Omarvallenilla/trmnl-himym-quotes
 name: How I Met Your Mother
 description: Best quotes of the best series ever
 refresh_interval: 1440
-custom_fields:
-  - keyname: about
-    field_type: author_bio
-    name: About This Plugin
-    category: entertainment,humor
-    description: Displays curated quotes and character portraits from How I Met Your Mother across Full, Half Horizontal, Half Vertical, and Quadrant e-ink layouts.
-    github_url: https://github.com/Omarvallenilla/trmnl-himym-quotes
-    learn_more_url: https://github.com/Omarvallenilla/trmnl-himym-quotes
