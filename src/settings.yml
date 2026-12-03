@@ -1,0 +1,18 @@
+---
+strategy: polling
+no_screen_padding: 'no'
+dark_mode: 'no'
+static_data: ''
+polling_verb: get
+framework_version: 3.4.7
+serverless_language: ''
+refresh_interval_floor: '720'
+polling_url: https://trmnl.blackcoreit.com/himym_quotes.json
+polling_headers: ''
+polling_body: ''
+id: 552672
+oauth_enabled: 'false'
+oauth_pkce_enabled: 'no'
+name: How I Met Your Mother
+description: Best quotes of the best series ever
+refresh_interval: 1440
